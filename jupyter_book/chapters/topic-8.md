@@ -588,7 +588,7 @@ For this exercise you will need the `colon` data in the survival package. This d
 ## Workshop Walkthrough Video
 
 <div style="position: relative; width: 100%; height: 0; padding-bottom: 56.25%; margin-bottom: 2rem;">
-  <iframe src="https://liverpool.cloud.panopto.eu/Panopto/Pages/Embed.aspx?id=adce44e4-c353-42e7-8de0-b51101099ae9&amp;autoplay=false&amp;offerviewer=true&amp;showtitle=true&amp;showbrand=true&amp;captions=true&amp;interactivity=all" style="border: 1px solid #464646; position: absolute; top: 0; left: 0; width: 100%; height: 100%; box-sizing: border-box;" allowfullscreen allow="autoplay" aria-label="Panopto Embedded Video Player" aria-description="Topic 8 workshop walkthrough"></iframe>
+  <iframe src="https://liverpool.cloud.panopto.eu/Panopto/Pages/Embed.aspx?id=eda6e3d7-8b61-40ec-a0f6-b511010dbbae&amp;autoplay=false&amp;offerviewer=true&amp;showtitle=true&amp;showbrand=true&amp;captions=true&amp;interactivity=all" style="border: 1px solid #464646; position: absolute; top: 0; left: 0; width: 100%; height: 100%; box-sizing: border-box;" allowfullscreen allow="autoplay" aria-label="Panopto Embedded Video Player" aria-description="Topic 8 workshop walkthrough"></iframe>
 </div>
 
 ## Exercise solutions
