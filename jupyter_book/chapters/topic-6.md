@@ -324,13 +324,13 @@ We'll principally use a method called deletion testing (sometimes called backwar
 
 Table 1. Definition of statistical models referred to in deletion testing.
 
-![](http://pcwww.liv.ac.uk/~stevep11/LIFE707/images/model_selection_table.png)
+![Definitions of the saturated, maximal, minimal adequate and null models](assets/topic-6/model-selection-table.png)
 
 ### The process of deletion testing
 
 A flow diagram of the process of deletion testing, as suggested by Crawley, is shown in Figure 1. (Other methods have been proposed, e.g. using `step`, but the process below is a bit more stringent and less likely to retain terms that are not significant.)
 
-![](http://pcwww.liv.ac.uk/~stevep11/LIFE707/images/model_selection_figure.png)
+![Flow diagram: start with the maximal model, use drop1, and while any term has p > 0.05 use update to remove the least significant term, ending at the minimal adequate model](assets/topic-6/model-selection-figure.png)
 
 Figure 1. Flow diagram of model selection process.
 
