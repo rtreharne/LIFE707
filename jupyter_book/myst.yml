@@ -23,6 +23,8 @@ project:
     - file: chapters/topic-7.md
     - file: chapters/topic-8.md
     - file: chapters/cycle-1-assignment.md
+    - file: chapters/mock-exam-1.md
+    - file: chapters/mock-exam-2.md
     - file: chapters/glossary.md
 site:
   # Pin the Book Theme to the newest release supported by jupyter-book 2.1.6.

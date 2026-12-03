@@ -1,0 +1,15 @@
+"dose_mg","metaboliser","reaction","no_reaction"
+50,"normal",0,20
+100,"normal",0,20
+150,"normal",3,17
+200,"normal",8,12
+250,"normal",10,10
+300,"normal",13,7
+350,"normal",17,3
+50,"poor",3,17
+100,"poor",3,17
+150,"poor",8,12
+200,"poor",16,4
+250,"poor",15,5
+300,"poor",18,2
+350,"poor",19,1
