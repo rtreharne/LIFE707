@@ -26,6 +26,7 @@ project:
     - file: chapters/mock-exam-1.md
     - file: chapters/mock-exam-2.md
     - file: chapters/glossary.md
+    - file: chapters/cycle-2-exam-brief.md
 site:
   # Pin the Book Theme to the newest release supported by jupyter-book 2.1.6.
   # Using the unpinned template name fetches the theme's main branch, which
